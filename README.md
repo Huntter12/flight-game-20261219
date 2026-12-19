@@ -1,8 +1,8 @@
 # Sky Courier: Archipelago Rescue ✈️
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--flight--game-ffc93c)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![zero cost](https://img.shields.io/badge/entry-zero--cost-12b5a5)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![offline](https://img.shields.io/badge/plays-offline-1d7fd1)](#how-to-run)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/Huntter12/flight-game-20261219/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/Huntter12/flight-game-20261219/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 An original chase-view flight game built for the make.fun bounty
 **[Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200)**.
